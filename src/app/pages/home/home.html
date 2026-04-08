@@ -1,0 +1,32 @@
+<main class="bg-base-200 p-4 lg:p-6">
+  <div class="mockup-browser border-base-300 border bg-base-100">
+    <div class="mockup-browser-toolbar">
+      <label class="input">
+        <input type="search" class="p-1" required placeholder="Search" [(ngModel)]="searchQuery" />
+      </label>
+    </div>
+    <div class="p-4 border-t border-base-300 min-h-[calc(100vh-10rem)] space-y-4 overflow-y-auto">
+      <div class="bg-base-200 p-4 rounded-2xl">
+        <h1 class="text-lg font-bold">Welcome to Playground</h1>
+        <p class="px-3 py-1.5 text-sm">
+          This is a playground for testing out Angular features. You can edit the code and see the
+          results in real time.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <div class="bg-base-200 p-4 rounded-2xl w-62.5">
+          <h2 class="text-md font-bold">Search Results</h2>
+          <p>
+            You searched for: <strong>{{ searchQuery() }}</strong>
+          </p>
+        </div>
+
+        <div class="bg-base-200 p-4 rounded-2xl w-62.5">
+          <h2 class="text-md font-bold">Counter Component</h2>
+          <app-counter></app-counter>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
